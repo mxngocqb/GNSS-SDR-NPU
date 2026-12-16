@@ -1,0 +1,4046 @@
+bench_sdr_acq_fftw I 3829190 3829190 BufferAllocator.cpp:100] Using DMA-BUF heap named: system
+ <W> Initializing HtpProvider
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.36.0/release/snpe_src/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+# backend: qnn:model=/data/pocketsdr/qnn/bin/acq_M16000_K21_w1_c3.a16.bin,threads=3 (FFT: FFTW wisdom)
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     1 0  31.8    9   4695   -606.02 0.5868750 4.811977e-02 0000000000000000    32.70
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     2 0  31.9   20   2339   5000.00 0.2923750 4.928306e-02 0000000000000000    31.94
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     3 0  32.0   19   4045   4575.49 0.5056250 4.973747e-02 0000000000000000    31.80
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     4 0  32.2    4   2918  -2897.40 0.3647500 5.133464e-02 0000000000000000    31.48
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     5 0  31.9   10    941   -225.58 0.1176250 4.907214e-02 0000000000000000    32.32
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     6 0  31.6   16   6517   2932.65 0.8146250 4.726376e-02 0000000000000000    31.90
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     7 0  32.1   14   5052   2101.79 0.6315000 5.088959e-02 0000000000000000    31.89
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     8 0  32.4    7   3811  -1349.64 0.4763750 5.291358e-02 0000000000000000    32.20
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA     9 0  32.1   17   2701   3518.86 0.3376250 5.059552e-02 0000000000000000    31.77
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    10 0  31.7   10   1747     23.86 0.2183750 4.770209e-02 0000000000000000    31.95
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    11 0  31.8    6   2208  -1965.46 0.2760000 4.854599e-02 0000000000000000    31.89
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    12 0  31.3    0   3865  -5000.00 0.4831250 4.510674e-02 0000000000000000    31.50
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    13 0  32.0    5   2647  -2599.52 0.3308750 4.996212e-02 0000000000000000    31.69
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    14 0  31.4    9   2552   -469.64 0.3190000 4.584932e-02 0000000000000000    31.88
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    15 0  32.2    6   1386  -2005.14 0.1732500 5.139705e-02 0000000000000000    33.24
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    16 1  35.8   19    621   4361.19 0.0776250 9.265792e-02 0000000000000000    31.78
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    17 0  31.8   16   5686   2938.81 0.7107500 4.865263e-02 0000000000000000    31.62
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    18 0  31.9    8   5326   -963.85 0.6657500 4.936453e-02 0000000000000000    31.73
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    19 0  31.7   16   5123   3066.12 0.6403750 4.767722e-02 0000000000000000    31.74
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    20 0  32.7    9   3279   -372.45 0.4098750 5.510123e-02 0000000000000000    33.05
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    21 0  31.8   16   4285   3059.69 0.5356250 4.869622e-02 0000000000000000    31.97
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    22 0  31.5   10   1269     44.23 0.1586250 4.614703e-02 0000000000000000    31.80
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    23 0  31.8    9   1575   -484.91 0.1968750 4.872381e-02 0000000000000000    31.80
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    24 0  31.7   19   5109   4408.49 0.6386250 4.775354e-02 0000000000000000    31.81
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    25 1  38.5    6   3093  -1970.84 0.3866250 1.552402e-01 0000000000000000    31.73
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    26 1  44.4   16   6054   3058.22 0.7567500 5.493626e-01 0000000000000000    33.30
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    27 0  32.0    3    509  -3581.11 0.0636250 4.964298e-02 0000000000000000    31.73
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    28 1  44.5   13   7265   1549.81 0.9081250 5.607292e-01 0000000000000000    31.78
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    29 1  43.7   13   4641   1420.52 0.5801250 4.724550e-01 0000000000000000    33.38
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    30 0  31.6    1   2573  -4517.20 0.3216250 4.745019e-02 0000000000000000    31.69
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    31 1  44.8   16   5475   2907.96 0.6843750 6.058667e-01 0000000000000000    31.82
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+L1CA    32 1  46.7    8   3079   -901.93 0.3848750 9.194155e-01 0000000000000000    32.33
+# L1CA: found=7/32 search=32.04 ms/sig cpu=35.03 ms/sig cpu_util=109.3%
+#   acc: calls=64 fallback=0 total=31.974 conv=0.255 in=0.879 exec=30.233 out=0.495 ms/call in=0.0 out=0.0 kB/call
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.36.0/release/snpe_src/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+ <W> No usable logger handle was found
+ <W> Logs will be sent to the system's default channel

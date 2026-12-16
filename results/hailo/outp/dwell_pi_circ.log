@@ -1,0 +1,30 @@
+K=1 t=1 cold: total mean 15.32 | warm: prepare 0.75, Hailo (2 frames) 7.77, peak 3.02, total mean 11.54
+K=1 t=2 cold: total mean 15.16 | warm: prepare 0.75, Hailo (2 frames) 7.78, peak 2.99, total mean 11.52
+K=1 t=3 cold: total mean 15.22 | warm: prepare 0.75, Hailo (2 frames) 7.78, peak 3.02, total mean 11.55
+K=1 t=4 cold: total mean 15.35 | warm: prepare 0.75, Hailo (2 frames) 7.79, peak 3.01, total mean 11.55
+K=1 t=5 cold: total mean 15.15 | warm: prepare 0.75, Hailo (2 frames) 7.78, peak 3.01, total mean 11.54
+K=1 detected: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 
+K=2 t=1 cold: total mean 20.01 | warm: prepare 0.85, Hailo (2 frames) 12.39, peak 3.07, total mean 16.32
+K=2 t=2 cold: total mean 20.07 | warm: prepare 0.83, Hailo (2 frames) 12.39, peak 2.99, total mean 16.21
+K=2 t=3 cold: total mean 19.98 | warm: prepare 0.85, Hailo (2 frames) 12.41, peak 2.99, total mean 16.25
+K=2 t=4 cold: total mean 19.96 | warm: prepare 0.84, Hailo (2 frames) 12.40, peak 2.98, total mean 16.22
+K=2 t=5 cold: total mean 19.89 | warm: prepare 0.84, Hailo (2 frames) 12.40, peak 2.99, total mean 16.24
+K=2 detected: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 
+K=5 t=1 cold: total mean 38.09 | warm: prepare 1.42, Hailo (2 frames) 29.45, peak 3.00, total mean 33.87
+K=5 t=2 cold: total mean 37.97 | warm: prepare 1.44, Hailo (2 frames) 29.44, peak 3.02, total mean 33.90
+K=5 t=3 cold: total mean 38.23 | warm: prepare 1.43, Hailo (2 frames) 29.45, peak 3.02, total mean 33.90
+K=5 t=4 cold: total mean 38.05 | warm: prepare 1.43, Hailo (2 frames) 29.45, peak 3.01, total mean 33.89
+K=5 t=5 cold: total mean 37.93 | warm: prepare 1.45, Hailo (2 frames) 29.45, peak 3.03, total mean 33.93
+K=5 detected: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 
+K=10 t=1 cold: total mean 65.56 | warm: prepare 2.21, Hailo (2 frames) 57.52, peak 3.06, total mean 62.80
+K=10 t=2 cold: total mean 65.31 | warm: prepare 2.24, Hailo (2 frames) 57.53, peak 2.99, total mean 62.76
+K=10 t=3 cold: total mean 65.50 | warm: prepare 2.18, Hailo (2 frames) 57.52, peak 3.01, total mean 62.71
+K=10 t=4 cold: total mean 65.36 | warm: prepare 2.19, Hailo (2 frames) 57.53, peak 3.08, total mean 62.79
+K=10 t=5 cold: total mean 65.41 | warm: prepare 2.19, Hailo (2 frames) 57.53, peak 3.04, total mean 62.76
+K=10 detected: 7 16 18 21 23 25 26 28 29 31 32 
+K=20 t=1 cold: total mean 126.03 | warm: prepare 3.77, Hailo (2 frames) 115.52, peak 3.08, total mean 122.37
+K=20 t=2 cold: total mean 126.18 | warm: prepare 3.75, Hailo (2 frames) 115.52, peak 2.98, total mean 122.25
+K=20 t=3 cold: total mean 126.24 | warm: prepare 3.75, Hailo (2 frames) 115.52, peak 3.10, total mean 122.37
+K=20 t=4 cold: total mean 126.05 | warm: prepare 3.72, Hailo (2 frames) 115.52, peak 3.14, total mean 122.38
+K=20 t=5 cold: total mean 126.00 | warm: prepare 3.68, Hailo (2 frames) 115.52, peak 3.03, total mean 122.23
+K=20 detected: 16 25 26 28 29 31 32 

@@ -1,0 +1,30 @@
+=== cpu
+# L1CA: found=7/32 search=51.83 ms/sig cpu=51.81 ms/sig cpu_util=100.0%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8
+# L1CA: found=7/32 search=38.94 ms/sig cpu=35.49 ms/sig cpu_util=91.1%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8,batch=16
+# L1CA: found=7/32 search=23.29 ms/sig cpu=37.13 ms/sig cpu_util=159.4%
+=== cpu
+# L1CA: found=7/32 search=51.73 ms/sig cpu=51.72 ms/sig cpu_util=100.0%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8
+# L1CA: found=7/32 search=38.94 ms/sig cpu=35.61 ms/sig cpu_util=91.5%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8,batch=16
+# L1CA: found=7/32 search=23.33 ms/sig cpu=37.23 ms/sig cpu_util=159.6%
+=== cpu
+# L1CA: found=7/32 search=51.86 ms/sig cpu=51.84 ms/sig cpu_util=100.0%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8
+# L1CA: found=7/32 search=38.60 ms/sig cpu=35.24 ms/sig cpu_util=91.3%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8,batch=16
+# L1CA: found=7/32 search=23.25 ms/sig cpu=36.98 ms/sig cpu_util=159.1%
+=== cpu
+# L1CA: found=7/32 search=52.25 ms/sig cpu=52.25 ms/sig cpu_util=100.0%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8
+# L1CA: found=7/32 search=39.19 ms/sig cpu=35.38 ms/sig cpu_util=90.3%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8,batch=16
+# L1CA: found=7/32 search=23.40 ms/sig cpu=37.06 ms/sig cpu_util=158.4%
+=== cpu
+# L1CA: found=7/32 search=52.20 ms/sig cpu=52.20 ms/sig cpu_util=100.0%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8
+# L1CA: found=7/32 search=38.79 ms/sig cpu=35.67 ms/sig cpu_util=92.0%
+=== hailo:hef=~/gnss/PocketSDR-NPU/lib/linux/hailo8,batch=16
+# L1CA: found=7/32 search=23.17 ms/sig cpu=37.17 ms/sig cpu_util=160.4%

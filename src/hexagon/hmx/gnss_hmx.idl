@@ -1,0 +1,13 @@
+#include "remote.idl"
+
+typedef sequence<octet> byte_buf;
+
+// HMX (Hexagon matrix unit) benchmark: GPS L1 C/A code-phase/Doppler search
+// written as an int8 GEMM against the circulant C/A code matrix.
+interface gnss_hmx : remote_handle64 {
+    long run(
+        in byte_buf request,     // gnss_hmx_request
+        in byte_buf samples,     // one 1 ms dwell, SC16 (int16 I/Q interleaved)
+        rout byte_buf response   // gnss_hmx_summary + results [+ dumps]
+    );
+};

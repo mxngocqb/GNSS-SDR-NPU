@@ -1,0 +1,17 @@
+30 chip 0
+31 chip 0
+32 chip 0
+33 chip 2
+34 chip 17
+35 chip 43
+36 chip 87
+37 chip 100
+38 chip 100
+39 chip 100
+40 chip 100
+41 chip 100
+42 chip 100
+43 chip 100
+44 chip 100
+45 chip 100
+noise chip 0

@@ -1,0 +1,7 @@
+FFT PCPS N=8000, 32 PRNs x 80 bins x 1 ms, 1 threads: median 77.45 ms, min 76.63 ms  [1]
+FFT PCPS N=8000, 32 PRNs x 80 bins x 1 ms, 3 threads: median 52.65 ms, min 48.91 ms  [1]
+FFT PCPS N=8000, 32 PRNs x 80 bins x 1 ms, 1 threads: median 79.37 ms, min 78.43 ms  [1]
+FFT PCPS N=8000, 32 PRNs x 21 bins x 20 ms, 1 threads: median 374.61 ms, min 372.92 ms  [1]
+FFT PCPS N=8000, 32 PRNs x 21 bins x 20 ms, 3 threads: median 399.89 ms, min 353.06 ms  [1]
+FFT PCPS N=8000, 32 PRNs x 21 bins x 20 ms, 1 threads: median 776.11 ms, min 771.27 ms  [1]
+FFT PCPS N=8000, 32 PRNs x 21 bins x 20 ms, 4 threads: median 277.35 ms, min 273.20 ms  [1]

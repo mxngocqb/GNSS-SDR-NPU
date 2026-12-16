@@ -1,0 +1,8 @@
+# Raspberry Pi 5 + Hailo-8, chip8_run with CHIP_PREP=1 (IF per sample, chip sums once, Doppler at the chip centres; two 4-phase frames per search), dec8_29.bin (29 segments, 8 MHz), 1 repeat, 4 host threads (2026-12-10, hailo/outp/prep2/design.txt; previous per-sample preparation: hailo8_prep0.txt)
+# HEF  PRNs  prepare_ms  hailo_ms  peak_ms  total_mean_ms  total_median_ms  cpu_ms
+m93P8   8   3.65  63.36 0.65  67.66  67.50  23.68
+m93P16 16   3.60  85.54 1.48  90.63  90.52  26.87
+m93P32 32   3.73 115.43 3.31 122.46 121.99  33.29
+# MACs per PRN (20 ms, 8 phases): 6720 rows x 1023 x 1023 = 7.033e9
+# Pocket four-step network acq_M16000_K7_R48_h (count.py over build() of gen_hailo_acq.py): 1.935e8 MACs per inference,
+# 60 inferences per PRN = 1.161e10 MACs per PRN; frame 64000 B in (4 x 16000) + 134400 B out (UINT16 200 x 336)

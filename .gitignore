@@ -1,0 +1,5 @@
+config.sh
+build/
+figures/
+__pycache__/
+*.pyc

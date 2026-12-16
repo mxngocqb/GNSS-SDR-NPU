@@ -1,0 +1,12 @@
+--- a/test/src/bench_sdr_acq.c	2026-12-16 17:00:03.785136842 +0700
++++ b/test/src/bench_sdr_acq.c	2026-12-16 17:00:03.787136843 +0700
+@@ -219,6 +219,9 @@
+             nseg = atoi(argv[++i]);
+         } else if (!strcmp(argv[i], "-tseg") && i + 1 < argc) {
+             tseg = atof(argv[++i]);
++        } else if (!strcmp(argv[i], "-tacq") && i + 1 < argc) {
++            extern double sdr_t_acq;
++            sdr_t_acq = atof(argv[++i]) * 1e-3;
+         } else if (!strcmp(argv[i], "-n") && i + 1 < argc) {
+             nrep = atoi(argv[++i]);
+         } else if (!strcmp(argv[i], "-acc") && i + 1 < argc) {

@@ -1,0 +1,45 @@
+== K=1 trial 1
+# L1CA: found=32/32 search=2.62 ms/sig cpu=2.62 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=8.79 ms/sig cpu=2.88 ms/sig cpu_util=32.7%
+== K=1 trial 2
+# L1CA: found=32/32 search=2.61 ms/sig cpu=2.61 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=8.47 ms/sig cpu=2.86 ms/sig cpu_util=33.7%
+== K=1 trial 3
+# L1CA: found=32/32 search=2.82 ms/sig cpu=2.82 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=8.46 ms/sig cpu=2.84 ms/sig cpu_util=33.5%
+== K=2 trial 1
+# L1CA: found=32/32 search=5.18 ms/sig cpu=5.18 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=9.64 ms/sig cpu=4.62 ms/sig cpu_util=47.9%
+== K=2 trial 2
+# L1CA: found=32/32 search=5.18 ms/sig cpu=5.18 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=9.59 ms/sig cpu=4.51 ms/sig cpu_util=47.0%
+== K=2 trial 3
+# L1CA: found=32/32 search=5.18 ms/sig cpu=5.18 ms/sig cpu_util=99.9%
+# L1CA: found=32/32 search=9.35 ms/sig cpu=4.53 ms/sig cpu_util=48.4%
+== K=5 trial 1
+# L1CA: found=32/32 search=12.85 ms/sig cpu=12.84 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=11.04 ms/sig cpu=9.57 ms/sig cpu_util=86.7%
+== K=5 trial 2
+# L1CA: found=32/32 search=12.80 ms/sig cpu=12.80 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=11.51 ms/sig cpu=9.57 ms/sig cpu_util=83.2%
+== K=5 trial 3
+# L1CA: found=32/32 search=12.83 ms/sig cpu=12.82 ms/sig cpu_util=100.0%
+# L1CA: found=32/32 search=11.73 ms/sig cpu=9.61 ms/sig cpu_util=81.9%
+== K=10 trial 1
+# L1CA: found=9/32 search=25.52 ms/sig cpu=25.51 ms/sig cpu_util=100.0%
+# L1CA: found=12/32 search=14.43 ms/sig cpu=17.84 ms/sig cpu_util=123.6%
+== K=10 trial 2
+# L1CA: found=9/32 search=25.56 ms/sig cpu=25.55 ms/sig cpu_util=100.0%
+# L1CA: found=12/32 search=14.35 ms/sig cpu=17.94 ms/sig cpu_util=125.0%
+== K=10 trial 3
+# L1CA: found=9/32 search=25.65 ms/sig cpu=25.65 ms/sig cpu_util=100.0%
+# L1CA: found=12/32 search=14.38 ms/sig cpu=18.23 ms/sig cpu_util=126.8%
+== K=20 trial 1
+# L1CA: found=7/32 search=51.16 ms/sig cpu=51.14 ms/sig cpu_util=100.0%
+# L1CA: found=7/32 search=23.14 ms/sig cpu=36.66 ms/sig cpu_util=158.4%
+== K=20 trial 2
+# L1CA: found=7/32 search=51.15 ms/sig cpu=51.15 ms/sig cpu_util=100.0%
+# L1CA: found=7/32 search=22.93 ms/sig cpu=36.79 ms/sig cpu_util=160.5%
+== K=20 trial 3
+# L1CA: found=7/32 search=51.04 ms/sig cpu=51.04 ms/sig cpu_util=100.0%
+# L1CA: found=7/32 search=22.97 ms/sig cpu=37.13 ms/sig cpu_util=161.6%

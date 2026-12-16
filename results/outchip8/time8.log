@@ -1,0 +1,20 @@
+=== trial 1
+# L1CA: found=7/32 search=24.14 ms/sig cpu=23.97 ms/sig cpu_util=99.3%
+# L1CA: found=7/32 search=19.00 ms/sig cpu=26.81 ms/sig cpu_util=141.1%
+32 PRNs per search, 1 segments x 10: first 52.37 ms = 1.637 ms/PRN, mean 54.43 ms = 1.701 ms/PRN (IF wipe 2.40, call 51.99, of which cDSP build+search 50.05)
+=== trial 2
+# L1CA: found=7/32 search=25.20 ms/sig cpu=25.03 ms/sig cpu_util=99.3%
+# L1CA: found=7/32 search=18.63 ms/sig cpu=26.12 ms/sig cpu_util=140.2%
+32 PRNs per search, 1 segments x 10: first 53.09 ms = 1.659 ms/PRN, mean 53.98 ms = 1.687 ms/PRN (IF wipe 1.85, call 52.10, of which cDSP build+search 50.27)
+=== trial 3
+# L1CA: found=7/32 search=26.16 ms/sig cpu=25.97 ms/sig cpu_util=99.3%
+# L1CA: found=7/32 search=18.77 ms/sig cpu=28.57 ms/sig cpu_util=152.2%
+32 PRNs per search, 1 segments x 10: first 52.97 ms = 1.655 ms/PRN, mean 53.99 ms = 1.687 ms/PRN (IF wipe 1.89, call 52.08, of which cDSP build+search 50.08)
+=== trial 4
+# L1CA: found=7/32 search=25.42 ms/sig cpu=25.23 ms/sig cpu_util=99.3%
+# L1CA: found=7/32 search=18.76 ms/sig cpu=28.30 ms/sig cpu_util=150.9%
+32 PRNs per search, 1 segments x 10: first 54.10 ms = 1.691 ms/PRN, mean 54.04 ms = 1.689 ms/PRN (IF wipe 1.94, call 52.07, of which cDSP build+search 50.04)
+=== trial 5
+# L1CA: found=7/32 search=26.46 ms/sig cpu=26.28 ms/sig cpu_util=99.3%
+# L1CA: found=7/32 search=19.16 ms/sig cpu=27.48 ms/sig cpu_util=143.5%
+32 PRNs per search, 1 segments x 10: first 54.93 ms = 1.717 ms/PRN, mean 54.58 ms = 1.706 ms/PRN (IF wipe 2.42, call 52.13, of which cDSP build+search 50.13)

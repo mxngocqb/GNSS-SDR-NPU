@@ -1,0 +1,9 @@
+== m93P8
+CPU time per search: mean 23.68 ms
+8 PRNs per search, 29 searches: prepare 3.65, Hailo (2 frames) 63.36, peak 0.65, total mean 67.66 median 67.50 ms = 8.457 ms/PRN (mean)
+== m93P16
+CPU time per search: mean 26.87 ms
+16 PRNs per search, 29 searches: prepare 3.60, Hailo (2 frames) 85.54, peak 1.48, total mean 90.63 median 90.52 ms = 5.664 ms/PRN (mean)
+== m93P32
+CPU time per search: mean 33.29 ms
+32 PRNs per search, 29 searches: prepare 3.73, Hailo (2 frames) 115.43, peak 3.31, total mean 122.46 median 121.99 ms = 3.827 ms/PRN (mean)

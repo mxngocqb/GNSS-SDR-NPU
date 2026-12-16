@@ -1,0 +1,4 @@
+# QCS8550, Pocket four-step on the Hexagon NPU (QNN port, acq_M16000_K21_w4_c3.h8, threads=3), SDR_ACC_QNN_PROF=1, segment at 10 s
+# L1CA: found=7/32 search=18.98 ms/sig cpu=27.49 ms/sig cpu_util=144.9%
+# acc: calls=64 total=18.943 conv=0.363 in=2.415 exec=15.778 out=0.228 ms/call
+# sdr_acc_qnn: M=16000 (A=100 B=160) K=21 nw=4 R=50; ms per call: prepare 2.415 run 15.778 out 0.192 peak 0.035

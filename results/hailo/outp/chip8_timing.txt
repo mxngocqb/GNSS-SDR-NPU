@@ -1,0 +1,5 @@
+trial 1 cold: total mean 139.36 = 4.355 ms/PRN  | warm(10): prepare 18.05 frames) 115.53 total mean 136.72 = 4.273 ms/PRN 
+trial 2 cold: total mean 139.38 = 4.356 ms/PRN  | warm(10): prepare 18.11 frames) 115.53 total mean 136.73 = 4.273 ms/PRN 
+trial 3 cold: total mean 139.65 = 4.364 ms/PRN  | warm(10): prepare 18.10 frames) 115.53 total mean 136.64 = 4.270 ms/PRN 
+trial 4 cold: total mean 138.27 = 4.321 ms/PRN  | warm(10): prepare 16.96 frames) 115.55 total mean 136.66 = 4.270 ms/PRN 
+trial 5 cold: total mean 139.70 = 4.366 ms/PRN  | warm(10): prepare 17.49 frames) 115.55 total mean 136.14 = 4.255 ms/PRN 

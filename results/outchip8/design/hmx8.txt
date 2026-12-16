@@ -1,0 +1,34 @@
+# N 8000, 21 bins from -5000 step 500 Hz, 29 segments x 1, first call 157.0 ms (weights+tables 97.9 ms)
+calls 32 53.259 8.329 40.524
+calls 16 32.401 8.199 20.217
+calls 8 22.669 8.161 10.112
+calls 4 18.254 8.144 5.059
+calls 2 15.675 8.137 2.537
+calls 1 13.467 8.156 1.276
+# N 8000, 21 bins from -5000 step 500 Hz, 29 segments x 1, first call 158.3 ms (weights+tables 98.8 ms)
+fill 1 32 14.331 12.747 12884901888
+fill 1 1 1.447 0.397 402653184
+fill 2 32 16.881 14.326 25769803776
+fill 2 1 2.404 0.445 805306368
+fill 5 32 23.841 18.728 60129542144
+fill 5 1 4.306 0.583 1879048192
+fill 10 32 32.745 25.942 115964116992
+fill 10 1 7.091 0.811 3623878656
+fill 20 32 53.281 40.533 227633266688
+fill 20 1 13.657 1.276 7113539584
+# N 8000, 21 bins from -5000 step 500 Hz, 29 segments x 1, first call 156.0 ms (weights+tables 98.8 ms)
+abl 0x80000 105.706 8.339 118.488
+abl 0x0 40.494 8.312 53.317
+abl 0x1000 26.021 8.145 38.599
+abl 0x3000 24.911 8.138 37.388
+
+# N 8000, 21 bins from -5000 step 500 Hz, 29 segments x 1, first call 158.6 ms (weights+tables 98.2 ms)
+calls 32 52.911 8.296 40.491 cpu 2.825
+calls 16 32.196 8.192 20.215 cpu 2.806
+calls 8 22.342 8.177 10.116 cpu 2.691
+calls 4 16.960 8.169 5.063 cpu 2.764
+calls 2 14.576 8.130 2.534 cpu 2.700
+calls 1 13.025 8.125 1.274 cpu 2.724
+
+# N 8000, 80 bins from -10000 step 250 Hz, 29 segments x 1, first call 393.9 ms (weights+tables 363.0 ms)
+one 25.766 3.773 20.384 42949672960

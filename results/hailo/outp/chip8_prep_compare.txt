@@ -1,0 +1,12 @@
+# 2026-12-08, Raspberry Pi 5 + Hailo-8 (governor performance), chip8_run.cpp built as chip8_run2, m93P32.hef, 4 host threads
+# CHIP_PREP=0: current preparation (per bin: wipe-off of IF + Doppler per sample, then prefix sums and chip sums)
+# CHIP_PREP=1: method order (IF per sample, chip sums of the 8 phases once, Doppler at the chip centres)
+# protocol segment dec8_t10.bin, 10 repeats per run, 3 runs per mode (means over the repeats):
+mode 0: prepare 16.37 16.60 16.37 ms | Hailo 115.51 115.53 115.52 | peak 3.14 3.09 3.02 | total 135.02 135.22 134.91 | CPU 84.7 84.9 83.7 ms
+mode 1: prepare  3.76  3.75  3.77 ms | Hailo 115.52 115.51 115.52 | peak 3.04 3.00 2.97 | total 122.32 122.27 122.25 | CPU 34.0 33.8 33.8 ms
+# detections on the protocol segment: same 7 PRNs (16 25 26 28 29 31 32), same bins and code phases; C/N0 equal except PRN 26 (44.7 -> 44.8)
+# 29 design segments (dec8_29.bin), 1 repeat:
+mode 0: prepare 16.15 | Hailo 115.43 | peak 3.08 | total mean 134.66 median 134.41 ms | CPU 83.7 ms
+mode 1: prepare  3.61 | Hailo 115.41 | peak 3.01 | total mean 122.03 median 121.86 ms | CPU 33.2 ms
+# decisions equal 927/928 (seg 10 PRN 12: 33.9 -> 34.1 dB-Hz at the 34 dB-Hz threshold); 197 common detections, all with the same bin
+# and code phase within 1 sample; C/N0 difference mean 0.0, range -0.1..+0.2 dB

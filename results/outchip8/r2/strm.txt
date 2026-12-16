@@ -1,0 +1,8 @@
+# 2026-12-14, QCS8550, chip8_bench strm (kernel c21n8000p8 with flag 0x100000), dec8_29.bin, 29 segments x 5 repeats, medians
+# flag 0: code tiles resident in VTCM; 0x100000: tiles kept in DDR and copied (HVX) into VTCM before each PRN in each of the two passes (2 x 2 MB per search)
+# strm flags scan_ms act_ms wall_ms
+# N 8000, 21 bins from -5000 step 500 Hz, 29 segments x 5, first call 165.4 ms (weights+tables 109.0 ms)
+strm 0x0 40.706 8.214 53.490
+strm 0x100000 41.222 8.702 54.627
+strm 0x0 40.701 8.206 53.335
+strm 0x100000 41.201 8.689 54.656

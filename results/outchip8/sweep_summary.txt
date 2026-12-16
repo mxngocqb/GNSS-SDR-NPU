@@ -1,0 +1,11 @@
+sweep_w10_c3.fp16 # L1CA: found=7/32 search=42.48 ms/sig cpu=42.95 ms/sig cpu_util=101.1%
+sweep_w1_c3.a16 # L1CA: found=7/32 search=32.04 ms/sig cpu=35.03 ms/sig cpu_util=109.3%
+sweep_w1_c3.fp16 # L1CA: found=7/32 search=34.65 ms/sig cpu=37.44 ms/sig cpu_util=108.1%
+sweep_w1_c3.h8 # L1CA: found=7/32 search=26.50 ms/sig cpu=33.53 ms/sig cpu_util=126.6%
+sweep_w20_c3.fp16 # L1CA: found=7/32 search=45.18 ms/sig cpu=35.95 ms/sig cpu_util=79.6%
+sweep_w2_c3.a16 # L1CA: found=7/32 search=26.16 ms/sig cpu=36.89 ms/sig cpu_util=141.0%
+sweep_w2_c3.fp16 # L1CA: found=7/32 search=25.51 ms/sig cpu=33.00 ms/sig cpu_util=129.4%
+sweep_w4_c3.a16 # L1CA: found=7/32 search=24.52 ms/sig cpu=32.81 ms/sig cpu_util=133.8%
+sweep_w4_c3.fp16 # L1CA: found=7/32 search=22.43 ms/sig cpu=28.62 ms/sig cpu_util=127.6%
+sweep_w4_c3.h8 # L1CA: found=7/32 search=18.52 ms/sig cpu=25.13 ms/sig cpu_util=135.7%
+sweep_w5_c3.fp16 # L1CA: found=7/32 search=34.74 ms/sig cpu=41.26 ms/sig cpu_util=118.8%

@@ -1,0 +1,8 @@
+# 2026-12-14, Raspberry Pi 5 + Hailo-8, hef_load.cpp, m93P32.hef (32 chip-rate codes, one context), 3 runs (2 shown, identical)
+m93P32.hef vdevice 12.7 model 8.9 configure 13.8 first_frame 63.3 total 98.7 ms
+m93P32.hef vdevice 12.7 model 9.1 configure 13.7 first_frame 63.4 total 98.8 ms
+# hailortcli run -t 5 --measure-latency (one frame of 4 phases, 21 bins, 20 dwells):
+# m93P32  (L=93,  W=11, one context): HW latency 56.33 ms per frame
+# m341P32 (L=341, W=3,  one context, 16.9-MB HEF, compiled 2026-12-14): HW latency 142.19 ms per frame
+# m1023P2 (L=1023, W=1, 2 PRNs, 9.4-MB HEF, single context after multi-context partition, compiled 2026-12-14 on Ubuntu PC w/ GPU): HW latency 22.47 ms per frame (11.2 ms per PRN vs 1.76 ms per PRN for m93P32)
+# m93P64 (L=93, W=11, PRNs 1-32 twice, 17.8-MB HEF, one context, memory 59.9%, compiled 2026-12-14 on Ubuntu PC): HW latency 294.89 ms per frame (4.61 ms per code) vs m93P32 56.33 ms re-measured same session
