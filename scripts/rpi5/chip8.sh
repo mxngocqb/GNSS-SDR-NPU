@@ -2,9 +2,9 @@
 # Chip-rate circulant search on the Hailo-8 (chip8_run: host prepares the chip sums of 8 phases and 21 bins, two
 # 4-phase frames per search, 4 host threads):
 #   1) protocol segment at 10 s, 5 trials: first search after set-up (cold) and mean of 10 repeats (warm)
-#      (Table "search time")                                  -> results/hailo/outp/prep2/timing.txt, t10_*.txt
-#   2) 29 design segments, networks of 8, 16 and 32 PRNs (Fig. fill, Table "batching", public recording)
-#                                                             -> results/hailo/outp/prep2/design.txt, d_*.txt
+#      (search time)                                  -> results/rpi5/prep2/timing.txt, t10_*.txt
+#   2) 29 design segments, networks of 8, 16 and 32 PRNs (batching, public recording)
+#                                                             -> results/rpi5/prep2/design.txt, d_*.txt
 . "$(dirname "$0")/../env.sh"
 R=$OUT/chip8; mkdir -p $R; cd $HEF
 for t in 1 2 3 4 5; do

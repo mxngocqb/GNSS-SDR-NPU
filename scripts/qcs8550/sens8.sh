@@ -1,8 +1,8 @@
 #!/bin/bash
 # Sensitivity test of PocketSDR-NPU (bench options of sens_test.sh, L1 C/A only) on the gen_sens.py data
-# (Fig. and Table "sensitivity"): Pocket SDR on the CPU, the four-step DFT on the NPU, and the chip-rate HMX search
+# (sensitivity test): Pocket SDR on the CPU, the four-step DFT on the NPU, and the chip-rate HMX search
 # on the same decimated samples (dec_dump + chip8_hmx, PRN 1 lines).
-# -> $OUT/sens8/{cpu,qnn,chip}/res_<cn0>.txt (results/outchip8/sens8), summary by sens_sum.py
+# -> $OUT/sens8/{cpu,qnn,chip}/res_<cn0>.txt (results/qcs8550/sens8), summary by sens_sum.py
 . "$(dirname "$0")/../env.sh"
 U=$PSDR/test/utest; O=$OUT/sens8; mkdir -p $O/cpu $O/qnn $O/chip
 C="-fmt RAW16 -f 24 -fo 1568,1227.6,1176.45,1207.14 -toff 0 -tseg 0.05 -dec 1:3:7.42"

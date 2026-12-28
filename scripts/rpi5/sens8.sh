@@ -1,8 +1,8 @@
 #!/bin/bash
 # Sensitivity test of PocketSDR-NPU (bench options of sens_test.sh, L1 C/A only) on the gen_sens.py data
-# (Fig. and Table "sensitivity"): Pocket SDR on the CPU, the four-step DFT on the Hailo-8 (released HEFs, batch 16),
+# (sensitivity test): Pocket SDR on the CPU, the four-step DFT on the Hailo-8 (released HEFs, batch 16),
 # and the chip-rate search on the same decimated samples (dec_dump + chip8_run, PRN 1 lines).
-# -> $OUT/sens8/{cpu,hailo,chip}/res_<cn0>.txt (results/hailo/outp/sens8, chip: results/hailo/outp/prep2/sens)
+# -> $OUT/sens8/{cpu,hailo,chip}/res_<cn0>.txt (results/rpi5/sens8, chip: results/rpi5/prep2/sens)
 . "$(dirname "$0")/../env.sh"
 U=$PSDR/test/utest; O=$OUT/sens8; mkdir -p $O/cpu $O/hailo $O/chip
 export SDR_ACC_PATH=$PSDR/lib/linux

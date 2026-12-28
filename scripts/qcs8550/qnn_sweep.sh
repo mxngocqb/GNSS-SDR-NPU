@@ -1,7 +1,7 @@
 #!/bin/bash
 # Configurations of the four-step DFT on the Hexagon NPU (windows per inference, precision), one trial each, same
 # protocol as time8.sh; the fastest (w4_c3.h8) is the baseline of the article.
-# -> $OUT/sweep_<config>/acq_qnn.{txt,log} (results/outchip8/sweep_*, sweep_summary.txt)
+# -> $OUT/sweep_<config>/acq_qnn.{txt,log} (results/qcs8550/fourstep_sweep/sweep_*, sweep_summary.txt)
 . "$(dirname "$0")/../env.sh"
 cd "$PSDR/test/eval"; qnn_env
 export SIGS="-sig L1CA -prn 1-32 -rfch 1" BENCH=../utest/bench_sdr_acq_fftw BENCH_OPTS="-wisdom fftw_wisdom.txt"

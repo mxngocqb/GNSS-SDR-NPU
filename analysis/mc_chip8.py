@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Monte Carlo of the chip-rate HMX kernel at 8 MHz (outchip8/mc/roc_K*.csv, N = 8000, 8 phases, grid 21 x 500 Hz from -5 kHz) against the FFTW
+"""Monte Carlo of the chip-rate HMX kernel at 8 MHz (qcs8550/mc/roc_K*.csv, N = 8000, 8 phases, grid 21 x 500 Hz from -5 kHz) against the FFTW
 single-precision search on the same samples: C/N0 at Pd = 0.5 / 0.9 (Pfa 1e-3), paired cluster bootstrap of the
 difference (trials resampled, thresholds re-estimated, 2000 replicates), statistic ratio, and the Pd curves.
 Uses curves() of bootstrap.py.
     python3 mc_chip8.py [--results DIR] [--hailo] [fig_out.pdf]
-        default: results/outchip8/mc/roc_K{1,5,20}.csv (HMX); --hailo: results/hailo/outp/mc/roc_K*_hailo.csv,
+        default: results/qcs8550/mc/roc_K{1,5,20}.csv (HMX); --hailo: results/rpi5/mc/roc_K*_hailo.csv,
         where the "hmx" rows hold the Hailo-8 statistics (mc_merge_hailo.py)
 Correct detection: bin within one bin and code phase within half a chip (N / 1023 / 2 samples) of the truth."""
 import argparse, csv, sys
@@ -47,7 +47,7 @@ res = {}
 print("| K | FFT Pd=0.5 | FFT Pd=0.9 | HMX Pd=0.5 | HMX Pd=0.9 | diff at 0.9 [95% CI] | undefined | ratio HMX/FFT | FA fft / hmx (absent) |")
 print("| ---: | ---: | ---: | ---: | ---: | --- | ---: | --- | --- |")
 for K in (1, 5, 20):
-    p = Path(args.results) / (f"hailo/outp/mc/roc_K{K}_hailo.csv" if args.hailo else f"outchip8/mc/roc_K{K}.csv")
+    p = Path(args.results) / (f"rpi5/mc/roc_K{K}_hailo.csv" if args.hailo else f"qcs8550/mc/roc_K{K}.csv")
     if not p.exists(): continue
     levels, S, C, P = load(p)
     nl, nt = S["fft"].shape[:2]

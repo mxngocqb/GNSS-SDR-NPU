@@ -1,10 +1,10 @@
 #!/bin/bash
-# Search time under the PocketSDR-NPU benchmark protocol (Table "search time", Fig. "time per signal"):
+# Search time under the PocketSDR-NPU benchmark protocol (search time):
 # acq_bench.sh of PocketSDR-NPU, L1 C/A PRNs 1-32 at 8 MHz, recording at 10 s, 5 trials, no process pinning.
 #   cpu   Pocket SDR on the CPU (bench_sdr_acq_fftw, FFTW wisdom of wisdom_add.c)
 #   qnn   four-step DFT on the Hexagon NPU (QNN port, 4 windows per inference, int8 + fp16 tail, 3 host threads)
 #   chip  chip-rate circulant search on HMX (the same segment, decimated by dec_dump; chip8_hmx, 10 repeats)
-# -> $OUT/time8/t<n>/acq_{cpu,qnn}.{txt,log}, acq_chip.txt; summary lines on stdout (results/outchip8/time8.log)
+# -> $OUT/time8/t<n>/acq_{cpu,qnn}.{txt,log}, acq_chip.txt; summary lines on stdout (results/qcs8550/time8/time8.log)
 . "$(dirname "$0")/../env.sh"
 cd "$PSDR/test/eval"
 export SIGS="-sig L1CA -prn 1-32 -rfch 1" BENCH=../utest/bench_sdr_acq_fftw BENCH_OPTS="-wisdom fftw_wisdom.txt"

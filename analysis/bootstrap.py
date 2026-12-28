@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paired cluster bootstrap of the Monte Carlo detection results (reviewer point 2).
+"""Paired cluster bootstrap of the Monte Carlo detection results.
 
     python3 analysis/bootstrap.py [results_dir] [replicates]
 
